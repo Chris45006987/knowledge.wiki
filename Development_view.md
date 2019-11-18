@@ -7,3 +7,6 @@
 
 # ===Programming Language===
 * https://www.tiobe.com/tiobe-index/
+
+# ===Debugging===
+* https://github.com/PowerShell/PowerShell/releases
