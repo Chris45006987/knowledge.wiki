@@ -1,1 +1,1 @@
-1
+* https://windowsloop.com/left-hand-friendly-mouse-cursor/ //左手鼠标
